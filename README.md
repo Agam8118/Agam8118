@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently a third year undergraduate student <br>I' m studying in Thapar Institute of Engineering and Technology ,Patiala<br>I'm pursuing my 4-year degree in Robotics and AI<br>I have built and doing some more projects in my field
+I'm currently a final year undergraduate student <br>I' m studying in Thapar Institute of Engineering and Technology ,Patiala<br>I'm pursuing my 4-year degree in Robotics and AI<br>I have built and doing some more projects in my field
 
 
 ## 🌐 Socials:
